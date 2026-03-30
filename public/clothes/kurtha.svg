@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#FEF3C7" rx="12"/>
+  <path d="M165 80 L155 95 L130 88 L142 130 L145 320 Q145 335 165 335 L235 335 Q255 335 255 320 L258 130 L270 88 L245 95 L235 80 Q220 65 200 75 Q180 65 165 80Z" fill="#D97706"/>
+  <path d="M165 80 Q180 65 200 75 Q220 65 235 80" fill="none" stroke="#B45309" stroke-width="2"/>
+  <rect x="155" y="130" width="90" height="40" rx="4" fill="#B45309" opacity="0.3"/>
+  <path d="M170 130 L170 170" stroke="#FBBF24" stroke-width="1.5"/>
+  <path d="M185 130 L185 170" stroke="#FBBF24" stroke-width="1.5"/>
+  <path d="M200 130 L200 170" stroke="#FBBF24" stroke-width="1.5"/>
+  <path d="M215 130 L215 170" stroke="#FBBF24" stroke-width="1.5"/>
+  <path d="M230 130 L230 170" stroke="#FBBF24" stroke-width="1.5"/>
+  <circle cx="200" cy="210" r="15" fill="#FBBF24" opacity="0.4"/>
+  <circle cx="200" cy="210" r="8" fill="#FBBF24" opacity="0.6"/>
+  <path d="M145 270 L255 270" stroke="#B45309" stroke-width="1" stroke-dasharray="6,3"/>
+  <text x="200" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#92400E">Traditional Kurtha</text>
+</svg>

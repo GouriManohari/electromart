@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#EDE9FE" rx="12"/>
+  <path d="M165 95 L155 105 L135 100 L145 130 L150 260 Q150 275 165 275 L235 275 Q250 275 250 260 L255 130 L265 100 L245 105 L235 95 Q220 80 200 90 Q180 80 165 95Z" fill="#7C3AED"/>
+  <path d="M165 95 Q180 80 200 90 Q220 80 235 95" fill="none" stroke="#6D28D9" stroke-width="2"/>
+  <path d="M145 130 L255 130" stroke="#6D28D9" stroke-width="1.5"/>
+  <line x1="200" y1="130" x2="200" y2="275" stroke="#6D28D9" stroke-width="0.5" opacity="0.4"/>
+  <path d="M150 260 Q200 285 250 260" stroke="#6D28D9" stroke-width="1.5" fill="none"/>
+  <text x="200" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#5B21B6">Elegant Cocktail Dress</text>
+</svg>

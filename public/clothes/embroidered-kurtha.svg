@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#F5F3FF" rx="12"/>
+  <path d="M155 100 L145 115 L120 105 L135 145 L138 330 Q138 345 155 345 L245 345 Q262 345 262 330 L265 145 L280 105 L255 115 L245 100 Q225 82 200 92 Q175 82 155 100Z" fill="#A855F7"/>
+  <path d="M155 100 Q175 82 200 92 Q225 82 245 100" fill="none" stroke="#9333EA" stroke-width="2"/>
+  <rect x="148" y="145" width="104" height="50" rx="4" fill="#9333EA" opacity="0.3"/>
+  <path d="M148 165 L252 165" stroke="#C084FC" stroke-width="1"/>
+  <path d="M148 180 L252 180" stroke="#C084FC" stroke-width="1"/>
+  <circle cx="170" cy="230" r="8" fill="#C084FC" opacity="0.5"/>
+  <circle cx="200" cy="250" r="8" fill="#C084FC" opacity="0.5"/>
+  <circle cx="230" cy="225" r="8" fill="#C084FC" opacity="0.5"/>
+  <circle cx="185" cy="280" r="6" fill="#C084FC" opacity="0.5"/>
+  <circle cx="215" cy="295" r="6" fill="#C084FC" opacity="0.5"/>
+  <text x="200" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#7E22CE">Embroidered Kurtha</text>
+</svg>

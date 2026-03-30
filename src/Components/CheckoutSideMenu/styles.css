@@ -1,0 +1,11 @@
+.checkout-side-menu {
+    width: 380px;
+    height: calc(100vh - 65px);
+    top: 65px;
+}
+
+@media (max-width: 640px) {
+    .checkout-side-menu {
+        width: 100%;
+    }
+}

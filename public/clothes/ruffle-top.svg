@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#FDF2F8" rx="12"/>
+  <path d="M160 95 L148 108 L128 100 L142 140 L145 250 Q145 265 160 265 L240 265 Q255 265 255 250 L258 140 L272 100 L252 108 L240 95 Q220 78 200 88 Q180 78 160 95Z" fill="#F472B6"/>
+  <path d="M160 95 Q180 78 200 88 Q220 78 240 95" fill="none" stroke="#EC4899" stroke-width="2"/>
+  <path d="M148 108 L128 100" stroke="#EC4899" stroke-width="2"/>
+  <path d="M252 108 L272 100" stroke="#EC4899" stroke-width="2"/>
+  <path d="M155 150 Q200 165 245 150" stroke="#EC4899" stroke-width="1.5" fill="none"/>
+  <path d="M155 190 Q200 205 245 190" stroke="#EC4899" stroke-width="1.5" fill="none"/>
+  <path d="M155 230 Q200 245 245 230" stroke="#EC4899" stroke-width="1.5" fill="none"/>
+  <text x="200" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#BE185D">Ruffle Blouse Top</text>
+</svg>

@@ -1,0 +1,11 @@
+.product-detail {
+    width: 380px;
+    height: calc(100vh - 65px);
+    top: 65px;
+}
+
+@media (max-width: 640px) {
+    .product-detail {
+        width: 100%;
+    }
+}

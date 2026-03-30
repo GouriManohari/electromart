@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#FFF1F2" rx="12"/>
+  <path d="M130 250 Q130 200 170 190 L175 180 Q180 165 200 165 Q220 165 225 180 L230 190 Q270 200 270 250 L270 260 Q270 270 260 270 L140 270 Q130 270 130 260Z" fill="#F43F5E"/>
+  <path d="M175 180 Q200 172 225 180" fill="none" stroke="#E11D48" stroke-width="2"/>
+  <path d="M130 250 L270 250" stroke="#E11D48" stroke-width="1"/>
+  <rect x="185" y="260" width="30" height="12" rx="2" fill="#E11D48"/>
+  <path d="M200 270 L200 285" stroke="#BE123C" stroke-width="8" stroke-linecap="round"/>
+  <path d="M200 285 L175 290 Q165 292 165 300 L165 310" stroke="#BE123C" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M200 285 L225 290 Q235 292 235 300 L235 310" stroke="#BE123C" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <text x="200" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#9F1239">Stiletto Heels</text>
+</svg>

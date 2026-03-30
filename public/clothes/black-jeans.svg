@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#F0FDF4" rx="12"/>
+  <rect x="148" y="80" width="104" height="40" rx="5" fill="#1F2937"/>
+  <rect x="190" y="65" width="20" height="18" rx="3" fill="#374151"/>
+  <rect x="145" y="120" width="110" height="190" rx="4" fill="#1F2937"/>
+  <line x1="200" y1="80" x2="200" y2="310" stroke="#374151" stroke-width="1.5"/>
+  <rect x="160" y="135" width="28" height="22" rx="3" fill="#374151"/>
+  <rect x="212" y="135" width="28" height="22" rx="3" fill="#374151"/>
+  <path d="M193 310 L193 325 L180 330" stroke="#374151" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M207 310 L207 325 L220 330" stroke="#374151" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <text x="200" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#166534">Slim Fit Black Jeans</text>
+</svg>

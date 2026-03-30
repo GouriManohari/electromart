@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#FFFBEB" rx="12"/>
+  <path d="M165 90 L153 105 L130 96 L143 138 L148 255 Q148 270 165 270 L235 270 Q252 270 252 255 L257 138 L270 96 L247 105 L235 90 Q220 73 200 83 Q180 73 165 90Z" fill="#F59E0B"/>
+  <path d="M165 90 Q180 73 200 83 Q220 73 235 90" fill="none" stroke="#D97706" stroke-width="2"/>
+  <path d="M153 105 L130 96" stroke="#D97706" stroke-width="2"/>
+  <path d="M247 105 L270 96" stroke="#D97706" stroke-width="2"/>
+  <rect x="185" y="105" width="30" height="25" rx="4" fill="#D97706" opacity="0.4"/>
+  <line x1="185" y1="110" x2="185" y2="125" stroke="#FCD34D" stroke-width="1"/>
+  <line x1="195" y1="105" x2="195" y2="130" stroke="#FCD34D" stroke-width="1"/>
+  <line x1="205" y1="105" x2="205" y2="130" stroke="#FCD34D" stroke-width="1"/>
+  <path d="M155 155 L245 155" stroke="#D97706" stroke-width="1" opacity="0.5"/>
+  <text x="200" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#92400E">Striped Polo Shirt</text>
+</svg>
